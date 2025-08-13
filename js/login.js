@@ -5,6 +5,6 @@ $(function () {
 
 function registerFn() {
   // window.open("register.html", "_blank");
-  opener.location.href = "register.html";
+  opener.location.href = "../html/register.html";
   window.close(); // 현재 페이지 닫기
 }

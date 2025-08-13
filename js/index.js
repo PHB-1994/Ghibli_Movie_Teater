@@ -56,7 +56,7 @@ function displayMovies(movies) {
   
   */
 function goToDetail(movieId) {
-  window.location.href = `detail.html?id=${movieId}`;
+  window.location.href = `html/detail.html?id=${movieId}`;
 }
 
 // 로그인 팝업 열기
@@ -76,10 +76,10 @@ function openLoginPopup() {
   top=${top}
   `;
 
-  window.open("login.html", "_blank", option);
+  window.open("html/login.html", "_blank", option);
 }
 
 // 회원가입 페이지로 이동
 function goToSignup() {
-  window.location.href = "register.html";
+  window.location.href = "html/register.html";
 }

@@ -34,12 +34,12 @@ function signup() {
 
   alert("회원가입이 완료되었습니다.");
 
-  window.location.href = "index.html";
+  window.location.href = "../index.html";
 }
 
 function hideMessages() {}
 
 function goToLogin() {
   window.open("login.html", "_blank", "width=450,height=600");
-  window.location.href = "index.html";
+  window.location.href = "../index.html";
 }
